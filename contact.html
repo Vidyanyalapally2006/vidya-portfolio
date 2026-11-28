@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Vidya Nyalapally</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .contact-section {
+            max-width: 1000px;
+            margin: 60px auto;
+            padding: 0 25px;
+        }
+
+        .page-heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .page-heading .subtitle {
+            color: var(--brown);
+            font-weight: 600;
+            letter-spacing: 2px;
+            font-size: 13px;
+        }
+
+        .page-heading h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(32px, 5vw, 48px);
+            color: var(--dark-brown);
+            margin: 12px 0;
+        }
+
+        .page-heading p {
+            color: var(--text-brown);
+            max-width: 650px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .contact-card {
+            background: rgba(255, 255, 255, 0.55);
+            border: 1px solid rgba(121, 92, 69, 0.15);
+            border-radius: 18px;
+            padding: 30px;
+        }
+
+        .contact-card h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--dark-brown);
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        .contact-card > p {
+            color: var(--text-brown);
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin: 22px 0;
+        }
+
+        .contact-icon {
+            width: 45px;
+            height: 45px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 13px;
+            background: var(--light-beige);
+            font-size: 20px;
+        }
+
+        .contact-item small {
+            display: block;
+            color: var(--brown);
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .contact-item a {
+            color: var(--dark-brown);
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        .availability {
+            margin-top: 25px;
+            padding: 18px;
+            background: var(--light-beige);
+            border-radius: 13px;
+            color: var(--text-brown);
+            line-height: 1.7;
+        }
+
+        .availability strong {
+            color: var(--dark-brown);
+        }
+
+        .contact-cta {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 13px 24px;
+            background: var(--brown);
+            color: white;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s ease;
+        }
+
+        .contact-cta:hover {
+            background: var(--dark-brown);
+        }
+
+        @media (max-width: 700px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-section {
+                margin: 40px auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">Vidya.</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="certifications.html">Certifications</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </header>
+
+    <main class="contact-section">
+
+        <div class="page-heading">
+            <span class="subtitle">LET'S CONNECT</span>
+            <h1>Get In Touch</h1>
+            <p>
+                I'm always open to connecting with people, discussing
+                opportunities, and learning about new projects.
+                Feel free to reach out!
+            </p>
+        </div>
+
+        <div class="contact-container">
+
+            <section class="contact-card">
+                <h2>Contact Information</h2>
+                <p>
+                    You can connect with me through email or my
+                    professional profiles.
+                </p>
+
+                <div class="contact-item">
+                    <div class="contact-icon">✉️</div>
+                    <div>
+                        <small>Email</small>
+                        <a href="mailto:vidyanyalapally@gmail.com">
+                            vidyanyalapally@gmail.com
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">💼</div>
+                    <div>
+                        <small>LinkedIn</small>
+                        <a href="https://www.linkedin.com/in/vidya-nyalapally/"
+                           target="_blank" rel="noopener noreferrer">
+                            View LinkedIn Profile
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">💻</div>
+                    <div>
+                        <small>GitHub</small>
+                        <a href="https://github.com/Vidyanyalapally2006"
+                           target="_blank" rel="noopener noreferrer">
+                            View GitHub Profile
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="contact-card">
+                <h2>Let's Work Together</h2>
+                <p>
+                    I am interested in starting my professional journey
+                    in data analytics and exploring opportunities where
+                    I can apply my technical and problem-solving skills.
+                </p>
+
+                <div class="availability">
+                    <strong>Open to opportunities</strong><br>
+                    Entry-level Data Analyst roles, internships,
+                    collaborative projects, and learning opportunities.
+                </div>
+
+                <a class="contact-cta"
+                   href="mailto:vidyanyalapally@gmail.com">
+                    Send Me an Email →
+                </a>
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Vidya Nyalapally. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

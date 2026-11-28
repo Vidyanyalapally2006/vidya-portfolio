@@ -1,0 +1,483 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Explore the data analytics, business intelligence, and AI projects developed by Vidya Nyalapally.">
+
+    <meta name="theme-color" content="#F5F0E7">
+
+    <title>Projects | Vidya Nyalapally</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .projects-hero {
+            padding: 85px 10% 45px;
+            text-align: center;
+        }
+
+        .projects-hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(38px, 5vw, 58px);
+            color: var(--dark-brown);
+            margin-bottom: 18px;
+        }
+
+        .projects-hero h1 span {
+            color: var(--brown);
+            font-style: italic;
+        }
+
+        .projects-hero p:last-child {
+            max-width: 650px;
+            margin: auto;
+            color: #766453;
+            font-size: 14px;
+            line-height: 1.9;
+        }
+
+        .projects-container {
+            padding: 35px 10% 100px;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 28px;
+        }
+
+        .project-card {
+            padding: 30px;
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 22px;
+            box-shadow: 0 15px 35px rgba(79, 56, 37, 0.07);
+            transition: 0.35s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .project-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 22px 45px rgba(79, 56, 37, 0.13);
+        }
+
+        .project-number {
+            font-size: 11px;
+            letter-spacing: 2px;
+            font-weight: 700;
+            color: var(--taupe);
+            margin-bottom: 17px;
+        }
+
+        .project-card h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--dark-brown);
+            font-size: 23px;
+            line-height: 1.35;
+            margin-bottom: 14px;
+        }
+
+        .project-card > p {
+            color: #766453;
+            font-size: 13px;
+            line-height: 1.8;
+            margin-bottom: 18px;
+        }
+
+        .project-card h3 {
+            font-size: 11px;
+            letter-spacing: 1.5px;
+            color: var(--brown);
+            margin-bottom: 12px;
+        }
+
+        .project-card ul {
+            padding-left: 18px;
+            margin-bottom: 22px;
+        }
+
+        .project-card li {
+            color: #766453;
+            font-size: 12px;
+            line-height: 1.8;
+            margin-bottom: 7px;
+        }
+
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: auto;
+            padding-top: 18px;
+            border-top: 1px solid rgba(121, 92, 69, 0.15);
+        }
+
+        .tech-stack span {
+            padding: 7px 12px;
+            border-radius: 20px;
+            background: var(--light-beige);
+            color: var(--brown);
+            font-size: 10px;
+            font-weight: 700;
+        }
+
+        .project-status {
+            display: inline-block;
+            align-self: flex-start;
+            margin-top: 14px;
+            padding: 6px 11px;
+            border-radius: 20px;
+            background: rgba(129, 147, 107, 0.13);
+            color: #65764F;
+            font-size: 10px;
+            font-weight: 700;
+        }
+
+        @media (max-width: 850px) {
+            .projects-container {
+                grid-template-columns: 1fr;
+                padding-left: 7%;
+                padding-right: 7%;
+            }
+
+            .projects-hero {
+                padding: 65px 7% 35px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            VIDYA<span>.</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html" class="active">Projects</a>
+            <a href="certifications.html">Certifications</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <a href="assets/resume.pdf" class="resume-button" download>
+            Download Resume
+        </a>
+
+    </header>
+
+
+    <!-- PROJECTS INTRODUCTION -->
+    <main>
+
+        <section class="projects-hero">
+
+            <p class="section-eyebrow">MY WORK & EXPERIENCE</p>
+
+            <h1>
+                Projects That Turn
+                <span>Ideas Into Insights.</span>
+            </h1>
+
+            <p>
+                A collection of academic and independent projects
+                where I explore data analytics, business intelligence,
+                machine learning, and AI-powered applications.
+                Each project represents an opportunity to learn,
+                experiment, and solve practical problems.
+            </p>
+
+        </section>
+
+
+        <!-- PROJECT CARDS -->
+        <section class="projects-container">
+
+
+            <!-- PROJECT 1 -->
+            <article class="project-card">
+
+                <span class="project-number">PROJECT 01</span>
+
+                <h2>SQL-Driven Business Analysis – Customer & Revenue Insights</h2>
+
+                <p>
+                    Analyzed retail and e-commerce data to understand
+                    customer behaviour, revenue contribution, and
+                    regional business performance.
+                </p>
+
+                <h3>KEY CONTRIBUTIONS</h3>
+
+                <ul>
+                    <li>Analyzed data across five or more related tables,
+                        including customers, orders, products, regions,
+                        and transactions.</li>
+
+                    <li>Applied SQL joins, CTEs, window functions,
+                        and aggregations to uncover business patterns.</li>
+
+                    <li>Identified customer segments contributing
+                        to 80% of revenue and examined regional
+                        churn trends.</li>
+                </ul>
+
+                <div class="tech-stack">
+                    <span>SQL</span>
+                    <span>PostgreSQL</span>
+                    <span>MySQL</span>
+                    <span>Business Analysis</span>
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 2 -->
+            <article class="project-card">
+
+                <span class="project-number">PROJECT 02</span>
+
+                <h2>Business KPI Dashboard – Sales Performance Analytics</h2>
+
+                <p>
+                    Created an interactive dashboard to monitor
+                    important business performance indicators
+                    and communicate sales insights visually.
+                </p>
+
+                <h3>KEY CONTRIBUTIONS</h3>
+
+                <ul>
+                    <li>Tracked revenue, sales growth, regional
+                        performance, and product trends.</li>
+
+                    <li>Created DAX measures and interactive
+                        drill-down features.</li>
+
+                    <li>Presented important findings through
+                        an executive summary and visual reports.</li>
+                </ul>
+
+                <div class="tech-stack">
+                    <span>Power BI</span>
+                    <span>DAX</span>
+                    <span>Data Modeling</span>
+                    <span>Data Visualization</span>
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 3 -->
+            <article class="project-card">
+
+                <span class="project-number">PROJECT 03</span>
+
+                <h2>AI Business Analytics Copilot</h2>
+
+                <p>
+                    Developed an AI-powered analytics application
+                    that helps users explore business data using
+                    natural-language questions.
+                </p>
+
+                <h3>KEY CONTRIBUTIONS</h3>
+
+                <ul>
+                    <li>Converted natural-language business questions
+                        into SQL queries.</li>
+
+                    <li>Implemented SQL safety validation,
+                        data cleaning, and business insights.</li>
+
+                    <li>Integrated KPI dashboards and interactive
+                        visualizations using Plotly.</li>
+
+                    <li>Integrated Gemini AI and deployed the
+                        application on Render.</li>
+                </ul>
+
+                <div class="tech-stack">
+                    <span>Python</span>
+                    <span>Pandas</span>
+                    <span>Flask</span>
+                    <span>SQL</span>
+                    <span>SQLite</span>
+                    <span>Plotly</span>
+                    <span>Gemini AI</span>
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 4 -->
+            <article class="project-card">
+
+                <span class="project-number">PROJECT 04</span>
+
+                <h2>Interactive Dashboard – Asian Transportation & Environmental Metrics</h2>
+
+                <p>
+                    Built an interactive dashboard to explore
+                    transportation and environmental indicators
+                    across 15 Asian countries.
+                </p>
+
+                <h3>KEY CONTRIBUTIONS</h3>
+
+                <ul>
+                    <li>Created interactive visualizations
+                        for multi-dimensional data exploration.</li>
+
+                    <li>Implemented filtering features to compare
+                        countries and environmental indicators.</li>
+
+                    <li>Explored emission patterns and regional trends
+                        through visual analytics.</li>
+                </ul>
+
+                <div class="tech-stack">
+                    <span>R</span>
+                    <span>ggplot2</span>
+                    <span>Plotly</span>
+                    <span>Data Visualization</span>
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 5 -->
+            <article class="project-card">
+
+                <span class="project-number">PROJECT 05</span>
+
+                <h2>Automated Job Application System</h2>
+
+                <p>
+                    Developed a Python-based system to analyze
+                    resumes and evaluate their relevance to
+                    job descriptions.
+                </p>
+
+                <h3>KEY CONTRIBUTIONS</h3>
+
+                <ul>
+                    <li>Implemented resume parsing and skill extraction
+                        using text-processing techniques.</li>
+
+                    <li>Applied keyword filtering to identify
+                        relevant candidate skills.</li>
+
+                    <li>Used similarity scoring to evaluate
+                        resume and job-description relevance.</li>
+                </ul>
+
+                <div class="tech-stack">
+                    <span>Python</span>
+                    <span>NLP</span>
+                    <span>Text Processing</span>
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 6 -->
+            <article class="project-card">
+
+                <span class="project-number">PROJECT 06</span>
+
+                <h2>Medical Support Chatbot Application</h2>
+
+                <p>
+                    Created a Python-based chatbot application
+                    designed to support medication reminders
+                    and notifications.
+                </p>
+
+                <h3>KEY CONTRIBUTIONS</h3>
+
+                <ul>
+                    <li>Developed basic medication reminder
+                        functionality.</li>
+
+                    <li>Designed notification features to help
+                        users keep track of medication schedules.</li>
+                </ul>
+
+                <div class="tech-stack">
+                    <span>Python</span>
+                    <span>Chatbot</span>
+                    <span>Notifications</span>
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 7 -->
+            <article class="project-card">
+
+                <span class="project-number">PROJECT 07</span>
+
+                <h2>Project Mentor – AI-Based Project Recommendation System</h2>
+
+                <p>
+                    Developing an AI-based recommendation system
+                    that suggests suitable project ideas based
+                    on user-related features.
+                </p>
+
+                <h3>KEY CONTRIBUTIONS</h3>
+
+                <ul>
+                    <li>Designed a recommendation approach using
+                        seven user-related features.</li>
+
+                    <li>Applied content-based filtering and
+                        similarity scoring to generate relevant
+                        project recommendations.</li>
+                </ul>
+
+                <div class="tech-stack">
+                    <span>Python</span>
+                    <span>Pandas</span>
+                    <span>Scikit-learn</span>
+                    <span>Machine Learning</span>
+                </div>
+
+                <span class="project-status">Currently Developing</span>
+
+            </article>
+
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>© 2026 Vidya Nyalapally. All rights reserved.</p>
+
+        <p>Designed with curiosity & creativity 🤎</p>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
